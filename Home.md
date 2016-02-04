@@ -2,6 +2,7 @@ Welcome to the CodilityStringChallenge wiki!
 
 ![](https://github.com/markshepherdc/CodilityStringChallenge/blob/master/question.png)
 
+```objectivec
 -(NSString *) solution :(NSString*)S{
     
     //Expandable String with length of 200
@@ -58,3 +59,6 @@ Welcome to the CodilityStringChallenge wiki!
     }
     return solutionString;
 } 
+
+
+```objectivec
